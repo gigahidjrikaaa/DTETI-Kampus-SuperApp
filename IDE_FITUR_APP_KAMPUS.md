@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Looking for Group
+* **Deskripsi Singkat:** Fitur ini membantu mahasiswa dalam mencari rekan yang berminat mengikuti kegiatan bersama, misalnya lomba, pelatihan, event, atau kegiatan hobi.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI sebagai target pengguna utama, sementara dosen dan tendik dapat memantau guna jadi referensi minat mahasiswa.
+* **Value Proposition:** Mempermudah mencari rekan yang memiliki minat yang serupa dalam mengikuti sebuah kegiatan.
+* **Diajukan oleh:** 540158.
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
