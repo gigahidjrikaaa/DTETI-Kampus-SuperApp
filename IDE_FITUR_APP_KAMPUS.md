@@ -44,6 +44,8 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Booking Room
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk memantau status peminjaman ruangan dan request peminjaman ruangan di DTETI
+* **Target Pengguna Utama:** Seluruh Mahasiswa dan dosen DTETI
+* **Value Proposition:** Mengurangi masalah miss communication antara peminjam dan tendik pengelola ruangan, mengurangi resiko peminjaman ruangan yang kedouble, peminjam bisa mengetahu status ruangan tanpa harus bertanya ke pengelola ruangan terlebih dahulu
+* **Diajukan oleh:** 544527
