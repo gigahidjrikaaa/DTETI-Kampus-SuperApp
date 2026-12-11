@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Peminjaman Ruangan Lab dan Alat-alat Lab
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk melakukan peminjaman ruangan lab atau alat-alat lab beserta komponennya dalam satu dashboard
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Dosen, Laboran
+* **Value Proposition:** Memudahkan peminjaman ruangan lab, terintegrasi langsung dengan laboran, digitalisasi, pencatatan waktu pinjam
+* **Diajukan oleh:** 534432
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
