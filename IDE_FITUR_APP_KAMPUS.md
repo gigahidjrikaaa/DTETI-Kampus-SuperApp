@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Temu Alumni
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mencari alumni UGM yang berada dalam industri, dengan beberapa filter kategori untuk membantu pencarian. 
+* **Target Pengguna Utama:** Mahasiswa dan Alumni UGM
+* **Value Proposition:** Membantu mahasiswa menambah relasi, dan alumni dalam mencari SDM berkualitas
+* **Diajukan oleh:** 539655
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
