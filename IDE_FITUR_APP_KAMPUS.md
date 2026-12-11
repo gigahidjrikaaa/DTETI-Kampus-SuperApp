@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+Nama Fitur: Cek Bentrok Jadwal Praktikum
+Deskripsi Singkat: Mahasiswa bisa memilih slot praktikum yang tersedia dan melihat peringatan jika waktunya bertabrakan dengan jadwal kuliah atau praktikum lain.
+Target Pengguna Utama: Mahasiswa DTETI dan asisten praktikum.
+Value Proposition: Mengurangi salah pilih jadwal dan permintaan pindah slot setelah pendaftaran.
+Diajukan oleh: Faaid Sakhaa - 539398
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
