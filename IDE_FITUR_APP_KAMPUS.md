@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+Nama Fitur: Project Minum Bergizi Gratis 
+Deskripsi Singkat: Fitur ini memungkinkan mahasiswa untuk mendapatkan minuman bergizi yang masih segar secara gratis setiap hari kerja di kampus. 
+Target Pengguna Utama: Mahasiswa S1 & S2 DTETI 
+Value Proposition: Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. 
+Diajukan oleh: 544012
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
