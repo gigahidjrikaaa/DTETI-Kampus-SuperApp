@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+- **Nama Fitur:** TETI Study & Project Buddy Finder
+- **Deskripsi Singkat:** Fitur berbasis pencocokan minat dan mata kuliah yang membantu mahasiswa menemukan teman belajar bareng, partner lomba (seperti Gemastik atau PKM), maupun rekan satu tim untuk proyek akhir.
+- **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+- **Value Proposition:** Memperluas jejaring pertemanan lintas angkatan, meningkatkan kolaborasi akademik, dan mempermudah pembentukan tim kompetisi yang solid.
+- **Diajukan oleh:** 543958
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
