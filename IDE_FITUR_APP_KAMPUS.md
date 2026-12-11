@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Smart Lab & Equipment Booking
+* **Deskripsi Singkat:** A real-time system for borrowing lab equipment (such as oscilloscopes, FPGA boards, and GPU servers) and booking DTETI lab schedules, complete with availability status and usage guides.
+* **Target Pengguna Utama:** DTETI Undergraduate students, Lab Assistants, and Lab Technicians
+* **Value Proposition:** Reduces queues and miscommunication in lab equipment borrowing while maximizing the utilization of practicum and research facilities.
+* **Diajukan oleh:** 536741
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
