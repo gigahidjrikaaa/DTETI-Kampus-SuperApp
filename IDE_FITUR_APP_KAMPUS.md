@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pengingat Praktikum
+* **Deskripsi Singkat:** Notifikasi jadwal, ruang, dan tenggat laporan.
+* **Target Pengguna Utama:** Mahasiswa DTETI yang mengikuti praktikum.
+* **Value Proposition:** Membantu praktikan mengikuti jadwal dan tenggat.
+* **Diajukan oleh:** 542739
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
