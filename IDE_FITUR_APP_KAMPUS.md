@@ -30,6 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** TeknikMaps
+* **Deskripsi Singkat:** Fitur ini adalah maps komplit dan updated untuk Fakultas Teknik UGM, seperti google Maps tapi  lebih terkhusus untuk FT. disini, mahasiswa, tendik, dan dosen dapat mengetahui peta FT UGM, serta beberapa fasilitas penting dan berguna seperti Masjid Teknik, lokasi-lokasi kantin, lokasi toyagama, lokasi tempat print seperti yang di Tekkim
+* **Target Pengguna Utama:** Seluruh anggota UGM dari mahasiswa, dosen, tendik, hingga tamu yang ingin datang
+* **Value Proposition:** Mempermudah akses informasi, sangat berguna bagi Mahasiswa baru, sangat berguna bagi tamu yang baru datang ke FT UGM, bisa ada update khusus untuk menunjukkan  flow masuk acara
+* **Diajukan oleh:** 532894
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
