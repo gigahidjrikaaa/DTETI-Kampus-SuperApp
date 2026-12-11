@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Program For Finding A Study Partner in DTETI
+* **Deskripsi Singkat:** This feature can be used if someone wants to find a study partner. Can be done in groups or by individual.
+* **Target Pengguna Utama:** All DTETI Students. Bachelor, Postgraduate, or Doctoral.
+* **Value Proposition:** To support learning and to build a healthy learning environment.
+* **Diajukan oleh:** 533008
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
