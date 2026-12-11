@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Form peminjaman ruangan 
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk meminjam ruangan di DTETI
+* **Target Pengguna Utama:** Warga DTETI [Contoh lain: Dosen, Staf, Alumni]
+* **Value Proposition:** Meningkatkan kenyamanan dan kemudahan perizinan peminjaman ruangan DTETI
+* **Diajukan oleh:** 539913
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
