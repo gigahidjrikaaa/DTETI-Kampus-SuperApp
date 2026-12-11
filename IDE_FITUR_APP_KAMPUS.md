@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Parkir Akurat Real-Time.
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi parkiran Fakultas Teknik UGM.
+* **Target Pengguna Utama:** Mahasiswa Fakultas Teknik, Dosen, dan Staf
+* **Value Proposition:** Mempermudah akses informasi parkiran Fakultas Teknik
+* **Diajukan oleh:** 546873
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
