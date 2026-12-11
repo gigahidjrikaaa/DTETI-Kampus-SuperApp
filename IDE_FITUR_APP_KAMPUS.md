@@ -35,7 +35,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+Feature Smart book untuk melakukan booking ruangan yang akan dipakai untuk melakukan diskusi agar mempermudah perencaanaan diskusi antar mahasiswa
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
