@@ -45,5 +45,9 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Kantin DTETI Digital 
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk memesan makanan dari tenant di kanti DTETI dengan menggunakan aplikasi DTETI Super App.
+* **Target Pengguna Utama:** Mahasiswa S1, S2, Dosen dan Tendik DTETI
+* **Value Proposition:** Meningkatkan rate kekenyangan mahasiswa dengan effort energi yang rendah 
+* **Diajukan oleh:** 544058
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
