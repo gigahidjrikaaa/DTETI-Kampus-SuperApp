@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+**Nama Fitur:** Pelayanan Pembentukan Komunitas
+**Deskripsi Singkat:** Projek ini menjadi wadah untuk mahasiswa yang memiliki ketertarikan yang sama untuk membentuk komunitas yang lebih besar
+**Target Pengguna Utama:** Seluruh mahasiswa, baik D4, S1, S2, ataupun S3
+**Value Proposition:** Memberikan sarana mahasiswa untuk mengembangkan minat bakat mahasiswa
+**Diajukan oleh:** 535860 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
