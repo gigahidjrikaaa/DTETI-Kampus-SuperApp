@@ -1,4 +1,5 @@
 # Template Repository: Log Ide Fitur DTETI SuperApp 💡
+My proposed idea: make an application that can provide user (staff and student of dteti) some information and can access some of server through this application. some main feature that should be there is : general dashboard for a general information or announcement, contact to academic, online consiltation etc.
 
 Selamat datang di template repository untuk Studi Kasus 0.
 
