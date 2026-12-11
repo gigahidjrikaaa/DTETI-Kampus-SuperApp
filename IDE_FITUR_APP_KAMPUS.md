@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Reminder Kelas
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk selalu mendapat notifikasi bahwa akan ada kelas di hari tersebut
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI 
+* **Value Proposition:** Mengingatkan mahasiswa untuk menghadiri perkuliahan
+* **Diajukan oleh:** 543841
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
