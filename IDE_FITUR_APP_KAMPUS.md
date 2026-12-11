@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Info Lomba 
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi mengenai berbagai perlombaan mulai dari tingkat Nasional dan Internasional. Selain itu disini mahasiswa juga dapat mencari Tim dan Partner Lomba.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Meningkatkan Prestasi Akademik Mahasiswa dan Membuat Jiwa Kompetisi Mahasiswa terbentuk di Luar Kampus juga.
+* **Diajukan oleh:** 545668
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
