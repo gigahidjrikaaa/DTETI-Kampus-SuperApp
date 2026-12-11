@@ -25,7 +25,8 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Feature Name:** Study Note for Exam
+* **Brief Description:** This features allows the student to study the exam effectively by creating a corresponding notes related to its exam components.
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
