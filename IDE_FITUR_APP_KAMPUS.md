@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Presensi QR  
+* **Deskripsi Singkat:** Fitur ini memungkinkan Mahasiswa untuk dapat presensi dengan QR di kelas  
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI  
+* **Value Proposition:** Presensi cepat anti titip absen dan mempermudah rekap serta digitalisasi  
+* **Diajukan oleh:** 535820  
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
