@@ -40,6 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Layanan Peminjaman Alat DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa meminjam alat yang disediakan oleh DTETI secara online dan data peminjaman dapat tersimpan di Database
+* **Target Pengguna Utama:** Mahasiswa DTETI UGM
+* **Value Proposition:** Mempermudah peminjaman alat departemen dan pencatatan menjadi terdigitalisasi
+* **Diajukan oleh:** 535054
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
