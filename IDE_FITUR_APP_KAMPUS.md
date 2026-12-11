@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Reminder Praktikum
+* **Deskripsi Singkat:** Fitur ini memberikan notifikasi pengingat kepada para mahasiswa yang mengambil mata kuliah praktikum agar senantiasa mengetahui jadwal praktikum yang sering terjadi penyesuaian.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Meminimalisir mahasiswa yang lupa akan perpindahan jadwal praktikum.
+* **Diajukan oleh:** 534192
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
