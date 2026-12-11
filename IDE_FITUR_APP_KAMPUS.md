@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pengelola informasi berbasis chatbot
+* **Deskripsi singkat:** Fitur ini memungkinkan mahasiswa untuk dapat menerima informasi sesuai dengan yang diperlukan dan dengan mudah hanya dengan bertanya ke chatbot dan chatbot akan memberikan informasi yang diinginkan.
+* **Target Pengguna Utama:** Meliputi seluruh civitas akademika yakni mahasiswa S1, S2, S3, Dosen dan Staf DTETI UGM.
+* **Value Proposition:** Membantu civitas akademika untuk mengelola informasi yang relevan dan membantu sebagai pengingat informasi akademik yang penting dan membantu dalam pencarian informasi.
+* **Diajukan oleh:** 534424
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
