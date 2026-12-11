@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Teman Lock-In
+* **Deskripsi Singkat:** Fitur ini merupakan tempat mahasiswa bisa mencari teman nugas ataupun belajar bersama
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Meningkatkan lingkup sosial, semnagat belajar, serta peluang bisnis (seperti usaha tutor luring) bagi mahasiswa
+* **Diajukan oleh:** 540199
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
