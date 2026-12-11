@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Sistem Peminatan Mata Kuliah dalam Penunjang KRS
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengetahui seberapa besar minat mahasiswa lainnya pada suatu mata kuliah dengan tujuan mempersiapkan lebih dini dalam pengisian kartu rencana studi
+* **Target Pengguna Utama:** Mahasiswa DTETI
+* **Value Proposition:** Meningkatkan persiapan dan perencanaan mahasiswa DTETI untuk semester selanjutnya
+* **Diajukan oleh:** 535330
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
