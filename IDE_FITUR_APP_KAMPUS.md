@@ -45,5 +45,5 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+Menambahkan fitur Darkmode guna mudah dibaca dan dipakai di kondisi ruangan gelap
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
