@@ -24,8 +24,11 @@ Format & Contoh Pengajuan Ide Fitur:
 Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda merasa fitur tersebut tidak cocok dengan kategori yang ada, silakan tambahkan di bagian "Ide Inovatif Lainnya". Lakukan penulisan markdown dengan baik, menghindari violation pada format markdown.
 
 ### A. Akademik & Pembelajaran 📚
-Fitur reminder tugas yaitu fitur yang memberikan notifikasi ketika terdapat tugas baru dan kembali memberi notifikasi beberapa hari dan jam sebelum deadline tugas.
-
+* **Nama Fitur:** Project Platform Belajar Reminder Tugas
+* **Deskripsi Singkat:** Fitur reminder tugas yaitu fitur yang memberikan notifikasi ketika terdapat tugas baru dan kembali memberi notifikasi beberapa hari dan jam sebelum deadline tugas.
+* **Target Pengguna Utama:** Mahasiswa DTETI
+* **Value Proposition:** Memberikan remider kepada mahasiswa terhadap tugasnya sehingga harapannya tidak ada tugas yang terlewat
+* **Diajukan oleh:** 545600
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
