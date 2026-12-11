@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Interactive map for DTETI
+* **Deskripsi Singkat:** This Map allows users to see a scaled down version of DTETI, being able to know where everything is
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI dan staff baru
+* **Value Proposition:** Mengurangi waktu staff dan mahasiswa baru mencari kelas atau ruangan di DTETI
+* **Diajukan oleh:** 533080
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
