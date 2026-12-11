@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Antrean Bimbingan Dosen
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa yang sudah memiliki dosen pembimbing TA/KP untuk memesan slot bimbingan dan mengajukan tanda tangan dokumen secara online, lengkap dengan nomor antrean dan notifikasi jadwal.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Dosen Pembimbing
+* **Value Proposition:** Mengurangi waktu menunggu di depan ruang dosen, jadwal bimbingan lebih teratur, dan dosen dapat mengatur ketersediaan waktunya.
+* **Diajukan oleh:** 545465
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
