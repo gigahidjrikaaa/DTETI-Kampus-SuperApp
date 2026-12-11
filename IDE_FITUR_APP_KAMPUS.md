@@ -41,6 +41,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Peminjaman Alat Laboratorium
+* **Deskripsi Singkat:** Mahasiswa bisa cek stok alat lab (osiloskop, multimeter, kit mikrokontroler, dll.) secara real-time lalu mengajukan peminjaman langsung dari aplikasi. Laboran tinggal approve, dan ada pengingat otomatis sebelum batas waktu pengembalian.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Laboran
+* **Value Proposition:** Tidak perlu bolak-balik ke lab hanya untuk tanya alat masih ada atau tidak, dan pencatatan peminjaman jadi lebih rapi dibanding form kertas.
+* **Diajukan oleh:** 543697
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
