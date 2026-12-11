@@ -1,16 +1,21 @@
-# Template Repository: Log Ide Fitur DTETI SuperApp 💡
+# Log Ide Fitur untuk DTETI SuperApp 🚀
 
 Selamat datang di template repository untuk Studi Kasus 0.
 
-**Deskripsi Singkat SuperApp:**
-DTETI SuperApp adalah aplikasi imajiner yang bertujuan untuk mengintegrasikan berbagai layanan dan informasi penting bagi mahasiswa dan staf DTETI UGM dalam satu platform yang mudah diakses.
+## Deskripsi Singkat SuperApp
 
-**Tujuan Studi Kasus Ini:**
-Tugas Anda adalah melakukan fork repository ini, membuat branch baru, menambahkan ide fitur Anda ke file `IDE_FITUR_APP_KAMPUS.md`, dan kemudian mengintegrasikan pembaruan dari repository utama (upstream), termasuk mengidentifikasi potensi konflik merge.
+DTETI Kampus SuperApp adalah aplikasi fiktif yang bertujuan untuk mengintegrasikan berbagai layanan dan informasi penting bagi mahasiswa dan staf DTETI UGM dalam satu platform yang mudah diakses.
 
-**Instruksi Detail:**
-Silakan cek soal ujian untuk instruksi yang lengkap.
+## Format Pengajuan Ide Fitur
 
-Pastikan Anda mengikuti semua instruksi dengan seksama, terutama terkait penamaan branch, format kontribusi, dan pesan commit.
+* **Nama Fitur:** Lost And Found di Lingkungan DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk melaporkan apabila kehilangan barang ataupun melapor apabila ada temuan barang.
+* **Target Pengguna Utama:** Seluruh bagian dari DTETI
+* **Value Proposition:** Mempermudah akses informasi apabila ada laporan barang hilang atau temuan
+* **Diajukan oleh:** 538308
 
-Semoga berhasil! 🚀
+# Kategori Ide Fitur
+### B. Navigasi & Informasi Kampus 🗺️
+<!-- START MENAMBAHKAN DI SINI -->
+Informasi mengenai lokasi penyimpanan barang temuan dan pusat informasi
+<!-- BERHENTI MENAMBAHKAN DI SINI -->
