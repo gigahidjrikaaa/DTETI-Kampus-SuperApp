@@ -29,8 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
+**Nama Fitur:** Project Cek Kantong Parkir
+**Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa FT untuk mengecek informasi dari kantong parkir
+**Target Pengguna Utama:** Mahasiswa S1 S2 FT
+**Value Proposition:** Memberi Mahasiswa informasi tentang ketersediaan kantong parkir
+**Diajukan oleh:** M Dimas Dwi Ananda 536904
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
