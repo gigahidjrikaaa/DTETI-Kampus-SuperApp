@@ -29,7 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
+**Nama Fitur:** Navigasi Lokasi Parkir yang Kosong
+**Deskripsi Singkat:** Fitur ini dapat membantu mahasiswa untuk medapatkan informasi lokasi di mana saja yang masih memiliki kantong parkir yang kosong
+**Target Pengguna Utama:** Mahasiswa
+**Value Proposition:** Mempermudah akses informasi
+**Diajukan oleh:** 543492
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
