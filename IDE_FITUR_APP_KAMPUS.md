@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pengecekan Status Proyektor
+* **Deskripsi Singkat:** Fitur ini mengecek ketersediaan proyektor yang ada di DTETI dengan tiga state: Tersedia, Tidak Tersedia, dan Rusak.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Dosen, dan Staf
+* **Value Proposition:** Mengetahui status proyektor agar pembelajaran di kelas berjalan lebih harmoni
+* **Diajukan oleh:** 533373
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
