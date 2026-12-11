@@ -26,6 +26,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Pengingat Deadline Tugas Terintegrasi
+* **Deskripsi Singkat:** Mengumpulkan semua tenggat tugas, kuis, dan responsi dari eLOK/eLisa dan asisten praktikum ke satu kalender, lalu mengirim notifikasi H-3, H-1, dan 6 jam sebelum deadline.
+* **Target Pengguna Utama:** Mahasiswa DTETI FT UGM
+* **Value Proposition:** Mengurangi tugas yang terlewat dan membantu mahasiswa mengatur waktu.
+* **Diajukan oleh:** 545092
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
