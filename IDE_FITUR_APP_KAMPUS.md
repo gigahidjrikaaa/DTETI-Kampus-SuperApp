@@ -29,7 +29,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
+Search & Filter : mempermudah pengguna dalam mencari maupun menyaring informasi yang sedang dicari.
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
