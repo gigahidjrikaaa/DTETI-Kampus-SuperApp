@@ -31,6 +31,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Peta Ketersediaan Ruang Belajar
+* **Deskripsi Singkat:** Menampilkan lokasi ruang belajar di DTETI beserta jam operasional dan status ketersediaan terbaru agar mahasiswa dapat menemukan tempat belajar yang sesuai.
+* **Target Pengguna Utama:** Mahasiswa DTETI
+* **Value Proposition:** Mempermudah mahasiswa menemukan ruang belajar yang tersedia dan mengurangi waktu mencari tempat belajar di kampus.
+* **Diajukan oleh:** 537942
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
