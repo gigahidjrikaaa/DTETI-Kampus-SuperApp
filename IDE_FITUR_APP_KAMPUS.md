@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Deteksi Kehadiran dan Presensi Otomatis
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa dan dosen untuk tidak perlu melakukan presensi secara manual lagi, caranya adalah dengan memberikan setiap sivitas nametag yang berisi chip yang bisa mendeteksi apabila sivitas berada dalam suatu ruangan atau tidak 
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Dosen, dan Staf
+* **Value Proposition:** Mempermudah proses presensi dan mengurangi kejadian lupa presensi di manapun
+* **Diajukan oleh:** 538984
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
