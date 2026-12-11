@@ -36,6 +36,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** UGM Market
+* **Deskripsi Singkat:** This feature work as marketplace for student that can sell, rent, or even exchange their unused item into more valuable item inside ugm environtment
+* **Target Pengguna Utama:** UGM Student and staff
+* **Value Proposition:** Improve social and also economic value inside ugm comunity 
+* **Diajukan oleh:** 536680
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
