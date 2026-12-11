@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Cek Ruang Kosong
+* **Deskripsi Singkat:** Menampilkan daftar ruang kelas dan laboratorium DTETI yang sedang kosong beserta jam nya sehingga mahasiswa mudah mendapat informasi ruang kosong untuk keperluan belajar
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Memudahkan akses informasi dan menghemat waktu
+* **Diajukan oleh:** 534951
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
