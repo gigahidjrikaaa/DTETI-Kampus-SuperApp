@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Reminder belajar
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan pengingat untuk belajar ketika ada quiz, ujian, atau mata kuliah mendatang yang nantinya juga bisa dikustomisasi.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Meningkatkan keinginan mahasiswa untuk belajar dan memahami pemahaman di kelas.
+* **Diajukan oleh:** 533730
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
