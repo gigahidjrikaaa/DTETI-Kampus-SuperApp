@@ -31,6 +31,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Cek Ketersediaan Ruang Belajar DTETI
+* **Deskripsi Singkat:** Mahasiswa dapat melihat ruang belajar yang tersedia berdasarkan jadwal pemakaian, beserta lokasi dan kapasitasnya.
+* **Target Pengguna Utama:** Mahasiswa DTETI UGM.
+* **Value Proposition:** Memudahkan mahasiswa mencari ruang untuk belajar atau mengerjakan tugas kelompok tanpa harus mengecek tiap ruangan.
+* **Diajukan oleh:** 545483
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
