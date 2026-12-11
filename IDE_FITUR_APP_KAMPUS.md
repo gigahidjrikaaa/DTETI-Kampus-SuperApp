@@ -45,5 +45,10 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Project Meet 
+* **Deskripsi Singkat:** Jadi nanti ada platform agar dosen bisa upload open projectnya dan mahasiswa tertarik bisa daftar dan nanti dialakukan seleksi 
+* **Target Pengguna Utama:** Dosen dan Mahasiswa
+* **Value Proposition:** Memberi kesempatan yang sama antara Mahasiswa agar bisa mencoba mengerjakan Project nyata dari Dosen langsung
+* **Diajukan oleh:** 544718
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
