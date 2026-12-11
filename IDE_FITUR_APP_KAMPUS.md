@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Informasi Kepanitiaan
+* **Deskripsi Singkat:** Fitur ini memmberikan mahasiswa informasi terbaru mengenai kepanitiaan, organisasi, dan komunitas yang tersedia untuk menambah pengalaman sosial mahasiswa DTETI di kampus.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Meningkatkan produktivitas dan kemudahan mencari informasi kepanitiaan, organisasi, dan komunitas yang sesuai dengan kebutuhan mahasiswa.
+* **Diajukan oleh:** 534368
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
