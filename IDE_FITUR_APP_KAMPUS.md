@@ -45,5 +45,9 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pesan Makanan Teknik Mart
+* **Deskripsi Singkat:** Fitur ini memungkinkan orang untuk tidak perlu lagi antri di teknik mart, cukup pesan, bayar dan ambil di tempat yang sudah ditentukan. 
+* **Target Pengguna Utama:** Seluruh rakyat FT UGM
+* **Value Proposition:** Mahasiswa tidak perlu antri di teknik mart, cukup pesan, bayar dan ambil di tempat yang sudah ditentukan.
+* **Diajukan oleh:** 542676
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
