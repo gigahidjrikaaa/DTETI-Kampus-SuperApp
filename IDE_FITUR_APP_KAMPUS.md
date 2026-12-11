@@ -24,7 +24,7 @@ Format & Contoh Pengajuan Ide Fitur:
 Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda merasa fitur tersebut tidak cocok dengan kategori yang ada, silakan tambahkan di bagian "Ide Inovatif Lainnya". Lakukan penulisan markdown dengan baik, menghindari violation pada format markdown.
 
 ### A. Akademik & Pembelajaran 📚
-<!-- START MENAMBAHKAN DI SINI -->
+Fitur reminder tugas yaitu fitur yang memberikan notifikasi ketika terdapat tugas baru dan kembali memberi notifikasi beberapa hari dan jam sebelum deadline tugas.
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
