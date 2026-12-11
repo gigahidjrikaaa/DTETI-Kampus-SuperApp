@@ -25,6 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Pengajuan Klaim Presensi Mahasiswa
+* **Deskripsi Singkat:** Sistem pengajuan klaim dan perbaikan presensi perkuliahan secara online lengkap dengan unggah bukti pendukung.
+* **Target Pengguna Utama:** Mahasiswa DTETI
+* **Value Proposition:** pengajuan lebih cepat, transparan, dan terpantau statusnya tanpa harus mengantre ke bagian akademik.
+* **Diajukan oleh:** 542344
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
