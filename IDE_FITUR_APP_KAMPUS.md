@@ -13,11 +13,11 @@ Tambahkan ide Anda sebagai satu blok entri baru.
 
 Format & Contoh Pengajuan Ide Fitur:
 
-* **Nama Fitur:** Project Makan Bergizi Gratis [Nama Fitur yang diusulkan]
-* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan makanan bergizi yang masih segar secara gratis setiap hari kerja di kampus. [Deskripsi Singkat]
-* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI [Contoh lain: Dosen, Staf, Alumni]
-* **Value Proposition:** Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. [Contoh lain: Mempermudah akses informasi, Meningkatkan kolaborasi antar mahasiswa]
-* **Diajukan oleh:** 123456
+* **Nama Fitur:** Autentikasi & Presensi Biometrik DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa, dosen, dan staf melakukan login akun SuperApp serta pencatatan kehadiran perkuliahan atau akses layanan kampus menggunakan biometrik perangkat (sidik jari atau wajah).
+* **Target Pengguna Utama:** Mahasiswa, Dosen, dan Staf DTETI UGM
+* **Value Proposition:** Mempercepat proses verifikasi kehadiran dan akses layanan sekaligus mengurangi risiko titip absen atau penyalahgunaan akun.
+* **Diajukan oleh:** Nabila Putri Barokah -541890
 
 ## Kategori Ide Fitur
 
