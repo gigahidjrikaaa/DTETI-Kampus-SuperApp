@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+## Nama Fitur: Penitipan Barang DTETI with Tracking
+## Deskripsi Singkat: Fitur ini memungkinkan mahasiswa untuk menitipkan barang bawaan secara gratis pada hari kerja di kampus khususnya DTETI.
+## Target Pengguna Utama: Seluruh Civitas Akademik DTETI, mahasiswa S1 & S2, Tenaga Pendidik, Dosen, dsb. 
+## Value Proposition: Meningkatkan keamanan dalam meninggal barang dan mengurangi risiko kehilangan barang yang terjadi secara tiba-tiba serta mempermudah akses dalam pencarian menggunakan fitur tracking. 
+## Diajukan oleh: 540500
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
