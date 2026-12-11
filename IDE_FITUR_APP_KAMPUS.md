@@ -30,7 +30,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+Fitur Canteen Crowd Tracker. Sebuah fitur di mana civitas bisa melihat kepadatan setiap kantin di kampus dan bisa melihat tenant yang tersedia serta produk yang mereka jual.
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
