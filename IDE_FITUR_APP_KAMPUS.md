@@ -26,6 +26,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Project Ballpoint Bertinta Gratis
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk merequest ballpoint baru setiap membutuhkan di kampus.
+* **Target Pengguna Utama:** Mahasiswa, Staf, Dosen]
+* **Value Proposition:** Membantu warga kampus yang tidak memiliki ballpoint
+* **Diajukan oleh:** 540091
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
