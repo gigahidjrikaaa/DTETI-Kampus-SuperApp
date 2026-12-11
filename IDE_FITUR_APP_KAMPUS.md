@@ -13,11 +13,11 @@ Tambahkan ide Anda sebagai satu blok entri baru.
 
 Format & Contoh Pengajuan Ide Fitur:
 
-* **Nama Fitur:** Project Makan Bergizi Gratis [Nama Fitur yang diusulkan]
-* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan makanan bergizi yang masih segar secara gratis setiap hari kerja di kampus. [Deskripsi Singkat]
-* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI [Contoh lain: Dosen, Staf, Alumni]
-* **Value Proposition:** Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. [Contoh lain: Mempermudah akses informasi, Meningkatkan kolaborasi antar mahasiswa]
-* **Diajukan oleh:** 123456
+* **Nama Fitur:** Manajemen Peminjaman dan Pencarian Ruang Kosong DTETI
+* **Deskripsi Singkat:** Fitur ini berguna untuk menampilkan daftar ruang kelas dan laboratorium DTETI yang sedang kosong/ tidak digunakan secara real-time beserta jadwal pemakaiannya.
+* **Target Pengguna Utama:** Mahasiswa S1, S2, dan Dosen DTETI
+* **Value Proposition:** Mempermudah mencari ruangan untuk kelas pengganti, tempat mengerjakan tugas, atau rapat tanpa harus mengajukan perizinan yang lumayan rumit di website persuratan-ft.
+* **Diajukan oleh:** 536237
 
 ## Kategori Ide Fitur
 
@@ -25,7 +25,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+- Manajemen Peminjaman dan Pencarian Ruang Kosong DTETI - 536237
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
