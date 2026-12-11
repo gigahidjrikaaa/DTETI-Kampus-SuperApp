@@ -14,3 +14,4 @@ Silakan cek soal ujian untuk instruksi yang lengkap.
 Pastikan Anda mengikuti semua instruksi dengan seksama, terutama terkait penamaan branch, format kontribusi, dan pesan commit.
 
 Semoga berhasil! 🚀
+'n-Nama Fitur:Reminder Tugas 'n-Deskripsi Singkat: Mencatat dan Mengurutkan Daftar Tugas Mahasiswa berdasarkan tanggal Deadline 'n-Target Pengguna Utama: Mahasiswa 'n-Value Proposition: Meningkatkan Ketepatan Tugas 'n-Diajukan oleh:541599 'n-Kategori Ide Fitur: A. Akademik & Pembelajaran
