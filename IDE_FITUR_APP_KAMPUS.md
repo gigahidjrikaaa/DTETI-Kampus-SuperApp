@@ -25,7 +25,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+Featur Live tutoring yang menawarkan sebuah layanan untuk belajar dan mengajar secara live dan dapat berkomentar untuk bertanya jawab. Selain itu dapat meakukan donasi ke tutor yang sedang live sebagi sara interaksi dan juga menambah pendapatan tutor selain dari views. 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
