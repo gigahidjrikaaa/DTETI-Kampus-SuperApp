@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** reservasiLab – Reservasi Ruang & Peminjaman Alat Laboratorium DTETI
+* **Deskripsi Singkat:** Mahasiswa dapat melihat jadwal ruang lab dan alat secara real-time, mengajukan peminjaman online untuk disetujui laboran, dan mendapat pengingat sebelum batas pengembalian.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Laboran, Dosen
+* **Value Proposition:** Mempercepat peminjaman, mengurangi bentrok jadwal lab, dan merapikan pencatatan alat.
+* **Diajukan oleh:** 532760
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
