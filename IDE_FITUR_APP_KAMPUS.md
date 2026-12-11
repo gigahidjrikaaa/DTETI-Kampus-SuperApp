@@ -13,11 +13,11 @@ Tambahkan ide Anda sebagai satu blok entri baru.
 
 Format & Contoh Pengajuan Ide Fitur:
 
-* **Nama Fitur:** Project Makan Bergizi Gratis [Nama Fitur yang diusulkan]
-* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan makanan bergizi yang masih segar secara gratis setiap hari kerja di kampus. [Deskripsi Singkat]
-* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI [Contoh lain: Dosen, Staf, Alumni]
-* **Value Proposition:** Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. [Contoh lain: Mempermudah akses informasi, Meningkatkan kolaborasi antar mahasiswa]
-* **Diajukan oleh:** 123456
+* **Nama Fitur:** Project kantin online DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk melakukan jual beli makanan dalam lingkup departemen
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Tendik, dan Dosen
+* **Value Proposition:** Meningkatkan perputaran ekonomi dalam skala kecil, membantu yang kelaparan serta mengasah skill bagi keluarga DTETI yang memiliki keterampilan memasak
+* **Diajukan oleh:** 543213
 
 ## Kategori Ide Fitur
 
@@ -25,7 +25,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+1. Memungkinkan mahasiswa lebih fokus belajar karna perut yang sudah terisi
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
@@ -35,7 +35,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+1. Mempererat kenalan dengan seluruh keluarga DTETI UGM
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
@@ -45,5 +45,5 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+1. Bisa pesan lewat chat dan COD  
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
