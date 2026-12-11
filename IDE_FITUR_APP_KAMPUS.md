@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Peminjaman Buku  
+* **Deskripsi Singkat:** Fitur ini memberikan akses kepada mahasiswa untuk meminjam buku dari DTETI ataupun sesama mahasiswa di DTETI  
+* **Target Pengguna Utama:** Mahasiswa DTETI  
+* **Value Proposition:** Memudahkan pencarian buku untuk kepentingan akademik  
+* **Diajukan oleh:** 540062  
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
