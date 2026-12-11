@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Scholarship and Exchange Dashboard
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi beasiswa dan pertukaran pelajar dengan cepat disertai cara mendaftar di dashboard juga terintegrasi dengan persuratan ft agar memudahkan mahasiswa.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Meningkatkan partisipasi mahasiswa untuk exchange dan membantu mendapatkan scholarship untuk menunjang akademik. Kemudian memudahkan untuk mendapatkan informasi terkait dengan hal tersebut dan cara mendaftarnya.
+* **Diajukan oleh:** 533842
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
