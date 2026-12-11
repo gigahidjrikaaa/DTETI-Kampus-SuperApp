@@ -26,6 +26,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Project Literasi Mahasiswa
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk dapat mengakses dan membaca buku kapan saja, dimana saja.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Meningkatkan literasi mahasiswa dan memudahkan akses informasi
+* **Diajukan Oleh:** 545752
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
