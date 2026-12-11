@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Project list tugas kuliah
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengetahui dan memantau list tugas setiap mata kuliah yang diambil.
+* **Target Pengguna Utama:** Mahasiswa S1, S2, dan S3
+* **Value Proposition:** Mempermudah akses informasi
+* **Diajukan oleh:** 545232
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
