@@ -44,6 +44,6 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
-<!-- START MENAMBAHKAN DI SINI -->
+otomatisasi jawdal yang sudah terinput ke kalender google secara otomatis
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
